@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контур — ближе к природе</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="wordmark" href="#start"><svg viewBox="0 0 42 35" aria-hidden="true"><path d="M1 33 16 6l10 17 6-10 9 20H1Z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="m16 6 6 10-7-3-5 5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg> КОНТУР</a>
+    <nav aria-label="Навигация"><a href="#trails">Маршруты</a><a href="#packing">Снаряжение</a><a href="#respect">Природа</a></nav>
+    <a class="nav-cta" href="#plan">План похода ↗</a>
+  </header>
+  <main>
+    <!-- 1. Вступительный экран -->
+    <section class="panel cover" id="start">
+      <div class="cover-content">
+        <p class="label"><span></span> ИДЕИ ДЛЯ ВЫХОДНЫХ · 01</p>
+        <h1>Горы ближе,<br>чем кажется.</h1>
+        <p>Путешествие не начинается с билета. Оно начинается с интереса к новому месту.</p>
+        <a class="pill" href="#trails">Выбрать маршрут <span>↘</span></a>
+      </div>
+      <div class="cover-caption"><span>Иллюстрация · горный пейзаж</span><span>Пешком. Осознанно. Неспешно.</span></div>
+    </section>
+    <!-- 2. Карточки маршрутов -->
+    <section class="panel trails" id="trails">
+      <div class="container">
+        <p class="label">02 · Идеи маршрутов</p>
+        <div class="section-head"><h2>Выбери<br>свой темп.</h2><p>Три вымышленных примера маршрутов для планирования. Реальные расстояния, погоду и доступность троп нужно уточнять заранее.</p></div>
+        <div class="trails-grid">
+          <article class="trail"><img src="assets/forest.svg" alt="Хвойный лес и холмы"><div class="trail-info"><span class="tag">Лёгкий</span><h3>Лесная петля</h3><p>Тихий прогулочный маршрут среди сосен.</p><div class="metrics"><span>4 км</span><span>1,5 ч</span><span>+100 м</span></div></div></article>
+          <article class="trail"><img src="assets/lake.svg" alt="Горное озеро в окружении скал"><div class="trail-info"><span class="tag">Средний</span><h3>У озера</h3><p>Воображаемая тропа с видом на водоём.</p><div class="metrics"><span>7 км</span><span>3 ч</span><span>+350 м</span></div></div></article>
+          <article class="trail"><img src="assets/ridge.svg" alt="Хребет и солнце"><div class="trail-info"><span class="tag">Сложный</span><h3>Линия хребта</h3><p>Долгая прогулка с перепадом высоты.</p><div class="metrics"><span>10 км</span><span>5 ч</span><span>+650 м</span></div></div></article>
+        </div>
+      </div>
+    </section>
+    <!-- 3. Снаряжение -->
+    <section class="panel packing" id="packing">
+      <div class="container packing-grid">
+        <div><p class="label">03 · Подготовка</p><h2>Лёгкий<br>рюкзак.</h2><p class="text">Не количество вещей, а продуманная подготовка делает короткое путешествие комфортнее. Собери минимум, подходящий к условиям маршрута.</p><a class="pill dark-pill" href="#plan">Перейти к плану ↘</a></div>
+        <div class="checklist">
+          <h3>Базовый список</h3>
+          <label><input type="checkbox"> Вода и перекус</label>
+          <label><input type="checkbox"> Удобная обувь</label>
+          <label><input type="checkbox"> Запасной слой одежды</label>
+          <label><input type="checkbox"> Карта и заряженный телефон</label>
+          <label><input type="checkbox"> Небольшая аптечка</label>
+          <label><input type="checkbox"> Пакет для мусора</label>
+          <p>Нажми на каждый пункт, чтобы отметить подготовку.</p>
+        </div>
+      </div>
+    </section>
+    <!-- 4. Экология -->
+    <section class="panel respect" id="respect">
+      <div class="container">
+        <p class="label">04 · Бережный подход</p>
+        <h2>Оставлять только<br>воспоминания.</h2>
+        <p class="text">Даже маленькие привычки помогают сохранять места, куда хочется возвращаться.</p>
+        <div class="values">
+          <article><span>01</span><h3>Не мусорить</h3><p>Всё, что принёс с собой, унеси обратно.</p></article>
+          <article><span>02</span><h3>Беречь тропы</h3><p>Передвигайся по разрешённым маршрутам.</p></article>
+          <article><span>03</span><h3>Уважать природу</h3><p>Не тревожь растения и диких животных.</p></article>
+        </div>
+      </div>
+    </section>
+    <!-- 5. План -->
+    <section class="panel plan" id="plan">
+      <div class="container">
+        <p class="label">05 · Твой план</p>
+        <div class="section-head"><h2>Спланируй<br>выходной.</h2><p>Заполни заметку, чтобы продумать свой маршрут. Данные не отправляются на сервер.</p></div>
+        <form class="plan-form" action="#plan" onsubmit="return false">
+          <div class="form-grid">
+            <label for="destination">Место похода<input id="destination" placeholder="Например, ближайший парк" required></label>
+            <label for="date">Предполагаемая дата<input type="date" id="date" required></label>
+            <label for="duration">Предпочтительный темп<select id="duration"><option>Лёгкий</option><option>Средний</option><option>Сложный</option></select></label>
+            <label for="count">Количество участников<input type="number" id="count" min="1" max="20" value="2"></label>
+          </div>
+          <label for="notes">Что взять или проверить<textarea id="notes" rows="3" placeholder="Проверь прогноз и условия маршрута"></textarea></label>
+          <div class="form-actions"><button type="submit" class="pill dark-pill">Составить заметку →</button><button type="reset" class="reset">Очистить</button></div>
+          <p class="answer" id="answer" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+    <!-- 6. Финальный экран -->
+    <section class="panel ending" id="finish">
+      <div class="container">
+        <p class="label">06 · До встречи на тропе</p>
+        <h2>Открой<br>новый горизонт.</h2>
+        <p>Подготовься, узнай больше о местности и найди свой собственный маршрут.</p>
+        <a class="pill" href="#start">К началу ↑</a>
+      </div>
+      <footer><span>КОНТУР © Учебная демонстрация</span><a href="#trails">Маршруты</a><a href="#packing">Список вещей</a><a href="#respect">Правила</a></footer>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
